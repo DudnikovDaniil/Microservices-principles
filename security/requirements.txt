@@ -1,0 +1,5 @@
+Flask==2.0.3
+prometheus-flask-exporter==0.20.1
+PyJWT==2.4.0
+passlib==1.7.4
+Werkzeug==2.0.3
