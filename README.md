@@ -8,7 +8,7 @@
 
 1. [Задача 1: API Gateway](#задача-1-api-gateway)
 2. [Задача 2: Брокер сообщений](#задача-2-брокер-сообщений)
-3. [Задача 3: API Gateway * (практика)](#задача-3-api-gateway--практика)
+3. [Задача 3: API Gateway (практика)](#задача-3-api-gateway-практика)
 4. [Результаты тестирования](#результаты-тестирования)
 
 ---
@@ -73,19 +73,19 @@
 
 ---
 
-## Задача 3: API Gateway *
+[Задача 3: API Gateway *](#задача-3-api-gateway-практика)
 
 ### Структура проекта
 
-![Структура проекта](screenshots/Структура%20проекта.png)
+![Структура проекта](screenshots/structure.png)
 
 ### Архитектура системы
 
-![Архитектура системы](screenshots/Архитектура.png)
+![Архитектура системы](screenshots/architecture.png)
 
 ### Маршруты API Gateway
 
-![Маршруты API Gateway](screenshots/Маршруты.png)
+![Маршруты API Gateway](screenshots/routes.png)
 
 ### Маршруты API Gateway
 
@@ -191,7 +191,7 @@ ls -lh download.jpg
 
 ### Финальный скриншот
 
-![Финальное тестирование](screenshots/00_final_test.png)
+![Финальное тестирование](screenshots/final_test.png)
 
 ### Вывод
 
